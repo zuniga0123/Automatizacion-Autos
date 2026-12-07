@@ -1,0 +1,11 @@
+Librerías de terceros para la vista «Ver como Word» (corren solo en el navegador de este equipo;
+no hacen llamadas a internet). Descargadas del registro oficial de npm y verificadas con su
+huella de integridad (sha512) antes de copiarlas aquí. No se modificaron.
+
+docx-preview 0.3.7  (Apache-2.0)  https://registry.npmjs.org/docx-preview/-/docx-preview-0.3.7.tgz
+  integridad del paquete: sha512-Lav69CTA/IYZPJTsKH7oYeoZjyg96N0wEJMNslGJnZJ+dMUZK85Lt5ASC79yUlD48ecWjuv+rkcmFt6EVPV0Xg==
+  archivo: dist/docx-preview.min.js          licencia: LICENCIA-docx-preview.txt
+
+jszip 3.10.1  (MIT o GPL-3.0; se usa bajo MIT)  https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz
+  integridad del paquete: sha512-xXDvecyTpGLrqFrvkrUSoxxfJI5AH7U8zxxtVclpsUtMCq4JQ290LY8AW5c7Ggnr/Y/oK+bQMbqK2qmtk3pN4g==
+  archivo: dist/jszip.min.js                 licencia: LICENCIA-jszip.txt

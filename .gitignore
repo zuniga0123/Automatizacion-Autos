@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------------------
+# NUNCA al repositorio: el repositorio lleva solo el código del programa.
+# Los datos de expedientes, los modelos reales y los autos generados se quedan
+# en el equipo del despacho.
+# ---------------------------------------------------------------------------
+datos/
+salida/
+practica/
+plantillas/
+modelos_originales/
+borradores_para_revision/
+INVENTARIO_AUTOS.md
+PLAN_Y_PREGUNTAS.md
+
+# Red de seguridad: ningún documento, hoja de cálculo ni imagen, esté donde esté.
+*.docx
+*.doc
+*.xlsx
+*.xlsm
+*.xls
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+~$*
+
+# Entorno de Python, temporales y lanzadores copiados por el instalador
+.venv/
+__pycache__/
+*.pyc
+app.nuevo/
+app.anterior/
+/iniciar_autos.bat
+/actualizar_autos.bat
+/practicar_autos.bat

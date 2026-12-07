@@ -1,0 +1,5 @@
+# cmd.exe necesita fin de línea de Windows en los .bat
+*.bat text eol=crlf
+
+# Librerías de terceros: se publican byte a byte (sus sumas sha512 están en vendor/LEEME.txt)
+app/web/vendor/*.js -text

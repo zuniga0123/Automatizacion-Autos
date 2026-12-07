@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automatización de Autos</title>
+  <link rel="stylesheet" href="/web/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="marca">
+      <strong>Automatización de Autos</strong>
+      <span id="juzgado"></span>
+    </div>
+    <nav id="menu">
+      <button data-vista="autos" class="activo">Autos</button>
+      <button data-vista="terminos">Términos</button>
+      <button data-vista="datos">Expedientes y datos</button>
+      <button data-vista="calendario">Calendario</button>
+      <button data-vista="historial">Historial</button>
+      <button data-vista="configuracion">Configuración</button>
+    </nav>
+  </header>
+
+  <div id="avisos-globales"></div>
+  <main id="principal"></main>
+
+  <div id="modal" class="modal oculto" role="dialog" aria-modal="true">
+    <div class="modal-caja">
+      <div class="modal-cab">
+        <h2 id="modal-titulo"></h2>
+        <button id="modal-cerrar" class="boton-icono" title="Cerrar">×</button>
+      </div>
+      <div id="modal-cuerpo"></div>
+      <div id="modal-pie"></div>
+    </div>
+  </div>
+  <div id="toast" class="oculto"></div>
+
+  <script src="/web/app.js"></script>
+</body>
+</html>
