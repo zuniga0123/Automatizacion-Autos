@@ -1,5 +1,6 @@
-# cmd.exe necesita fin de línea de Windows en los .bat
-*.bat text eol=crlf
+# cmd.exe necesita fin de línea de Windows (CRLF) en los .bat: se guardan byte a byte, así también
+# llegan bien cuando se descargan sueltos desde GitHub («Download raw file»).
+*.bat -text
 
 # Librerías de terceros: se publican byte a byte (sus sumas sha512 están en vendor/LEEME.txt)
 app/web/vendor/*.js -text
